@@ -1,0 +1,76 @@
+export const PALETTE = {
+  bgDark: '#6D6053',         // Screen background
+  cardDark: '#7D7063',       // Brown card background
+  creamCard: '#F7F2EC',      // Light cream surface for profile/inputs/buttons
+  creamTextDark: '#3A3229',  // Dark text on cream background
+  textLight: '#F7F2EC',      // Primary light text
+  textMuted: '#C5BBB0',      // Secondary muted text
+  chipActive: '#E6DDD2',     // Active filter chip cream
+};
+
+export const themeColors = {
+  light: {
+    isDark: false,
+    background: '#6D6053',
+    card: '#7D7063',
+    cardElevated: '#F7F2EC',
+    cardElevatedText: '#3A3229',
+    whiteInputBg: '#F7F2EC',
+    whiteInputText: '#3A3229',
+    whiteInputPlaceholder: '#A09588',
+    textPrimary: '#F7F2EC',
+    textSecondary: '#C5BBB0',
+    textDark: '#3A3229',
+    icon: '#F7F2EC',
+    iconDark: '#3A3229',
+    border: 'transparent',
+    accent: '#E6DDD2',
+    inputBg: 'rgba(247, 242, 236, 0.15)',
+    inputText: '#F7F2EC',
+    inputPlaceholder: '#C5BBB0',
+    progressTrack: 'rgba(247, 242, 236, 0.25)',
+    progressFill: '#F7F2EC',
+    modalOverlay: 'rgba(25, 20, 16, 0.8)',
+    modalContainer: '#6D6053',
+    modalCard: '#7D7063',
+    chipActive: '#E6DDD2',
+    chipActiveText: '#3A3229',
+    chipInactive: 'rgba(125, 112, 99, 0.6)',
+    chipInactiveText: '#F7F2EC',
+    tabBarBg: '#E6DDD2',
+    tabBarText: '#6D6053',
+    tabBarTextActive: '#3A3229',
+  },
+  dark: {
+    isDark: true,
+    background: '#4E4338',
+    card: '#5E5246',
+    cardElevated: '#C5BBB0',
+    cardElevatedText: '#2A2219',
+    whiteInputBg: '#F7F2EC',
+    whiteInputText: '#3A3229',
+    whiteInputPlaceholder: '#A09588',
+    textPrimary: '#F7F2EC',
+    textSecondary: '#C5BBB0',
+    textDark: '#3A3229',
+    icon: '#F7F2EC',
+    iconDark: '#3A3229',
+    border: 'transparent',
+    accent: '#E6DDD2',
+    inputBg: 'rgba(25, 20, 16, 0.4)',
+    inputText: '#F7F2EC',
+    inputPlaceholder: '#C5BBB0',
+    progressTrack: 'rgba(197, 187, 176, 0.3)',
+    progressFill: '#E6DDD2',
+    modalOverlay: 'rgba(15, 12, 9, 0.85)',
+    modalContainer: '#4E4338',
+    modalCard: '#5E5246',
+    chipActive: '#C5BBB0',
+    chipActiveText: '#2A2219',
+    chipInactive: 'rgba(94, 82, 70, 0.6)',
+    chipInactiveText: '#C5BBB0',
+    tabBarBg: '#3A3229',
+    tabBarText: '#C5BBB0',
+    tabBarTextActive: '#F7F2EC',
+  },
+};
